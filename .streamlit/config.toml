@@ -1,0 +1,15 @@
+# Streamlit settings for `python -m streamlit run app.py`, read from this folder (run the app from
+# the project folder, as README.md says).
+
+[client]
+# Hide Streamlit's developer toolbar items (such as the "Deploy" button): users only need the app.
+toolbarMode = "minimal"
+
+[server]
+# Without this, the first `streamlit run` on a machine stops in the terminal to ask for an email
+# address before the app starts.
+showEmailPrompt = false
+
+[browser]
+# Do not send usage statistics to Streamlit.
+gatherUsageStats = false

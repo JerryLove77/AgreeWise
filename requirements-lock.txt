@@ -1,0 +1,16 @@
+# Exact versions of one tested environment, for reproducing it:
+#     python -m pip install -r requirements-lock.txt
+# requirements.txt gives the minimum versions and is enough for normal use.
+#
+# Tested on December 9, 2026 with Python 3.11.16 (macOS arm64, CPU): the whole pipeline of the
+# README was run from the raw data. The tuned parameters and results/lexical_*.json came out
+# identical to the committed files. In the dense results, the "not found" thresholds changed in
+# the 8th decimal and every number in results/evaluation.md was the same except one p-value
+# (0.446 -> 0.447). All unit tests pass.
+numpy==2.4.6
+pandas==3.1.2
+torch==2.15.0
+transformers==5.25.1
+sentence-transformers==6.3.0
+streamlit==1.68.0
+pytest==9.2.0

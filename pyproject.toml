@@ -1,0 +1,18 @@
+# Optional: `python -m pip install -e .` makes `import agreewise` work from any folder.
+# The scripts, the app and the tests add src/ to the path themselves, so it is not required.
+# Install runtime and test dependencies from requirements.txt.
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agreewise"
+version = "0.1.0"
+description = "Answering plain-language questions over privacy policies (CS 410 project)"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
