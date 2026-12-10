@@ -1,3 +1,5 @@
+"""Check tokenization and the Porter stemmer against the published examples."""
+
 import unittest
 
 from agreewise.text import porter_stem, tokenize

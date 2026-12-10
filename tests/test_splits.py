@@ -1,3 +1,5 @@
+"""Check the deterministic split of training policies into train and validation."""
+
 import unittest
 
 from agreewise.splits import VALIDATION_POLICIES, split_train_policies

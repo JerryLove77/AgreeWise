@@ -1,3 +1,5 @@
+"""Check loading PrivacyQA through the data facade and saving and loading the corpus."""
+
 import tempfile
 import unittest
 from pathlib import Path

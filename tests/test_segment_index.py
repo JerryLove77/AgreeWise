@@ -1,3 +1,5 @@
+"""Check passage construction and the inverted index statistics and postings."""
+
 import unittest
 
 from agreewise.data import Policy

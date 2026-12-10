@@ -1,3 +1,5 @@
+"""Check BM25 scoring, ranking, pseudo-relevance feedback and the lexical parameter files."""
+
 import math
 import tempfile
 from dataclasses import replace

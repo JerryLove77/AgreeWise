@@ -1,3 +1,5 @@
+"""Check the core PrivacyQA loader, relevance labels and sentence and paragraph passages."""
+
 import pytest
 
 from agreewise.core import config

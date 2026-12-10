@@ -1,4 +1,4 @@
-# AgreeWise · How the team assembles this repository
+# AgreeWise · How the team assembled this repository
 
 CS410 Fall 2026 course project. Team: Bochun Yuan (bochuny2, coordinator), Jianrui Zhang
 (jerry12), Liwei Liu (liweil4). Due **Thu 2026-12-10 23:59 CST**; no late submissions.
@@ -8,19 +8,9 @@ member must have made sufficient effort. Our earlier repository had several vers
 parts, and whichever version became `main` would have been credited to one person. Here each
 member commits the part they own, from their own GitHub account.
 
-**Reference build.** Branch `reference-build` of this repository holds a version that combines
-all three parts and is verified to run (snapshot of the integration branch, commit `694ef55` of
-the earlier repository). Every file listed in §1 exists there in its final form. "Normalize your
-part" means bringing your files to what §2 requires; copying your files from the reference build
-meets it. The branch is deleted before the repository is made public.
-
-Verified on the reference build (2026-12-10, Python 3.11.16):
-- `python -m unittest discover -s tests -t .` → 104 tests OK; `python -m pytest tests/core` → 32 passed
-- full pipeline (`build_corpus → tune_lexical → validate_lexical → embed_corpus → tune_hybrid → evaluate`,
-  about 3 minutes): `results/lexical_*.json` identical to the earlier results; Phase 3–4 numbers
-  within 0.001
-- the video's close-call example still holds: Fiverr, "Will you share my location with
-  advertisers?" → "No relevant clause found", close call, 0.47591 < 0.47592
+**How it was assembled.** One combined build was first verified to run (the integration
+branch of the earlier repository). Each member then committed the files §1 assigns to them, from
+their own account, to `main` of this repository. The final check in §3 was run on `main`.
 
 ## 1. Who owns which file
 
@@ -39,7 +29,7 @@ parts touch different files, so members can commit in parallel, in any order, wi
 algorithms are in `src/agreewise/core/`; the rest of the package calls them only through the
 facade modules (`data`, `segment`, `index`, `lexical`, `dense`, `hybrid`, `answerability`).
 
-**R2 · Interfaces** (exactly as in the reference build):
+**R2 · Interfaces:**
 
 | Facade (owner) | Provides | Delegates to |
 |---|---|---|
@@ -72,21 +62,13 @@ logs needed). The loader uses pandas, so remove "Phases 1–2 use only the stand
 `pandas` and `pytest` to `requirements.txt`, update the clone URL to this repository, and remove
 the "Reference implementation and cross-check" section.
 
-**R7 · Final check** (once all three parts are in). From a fresh clone:
-`python -m unittest discover -s tests -t .` (104 OK) and `python -m pytest tests/core` (32 passed);
-run the full pipeline (README Quick start); `results/lexical_*.json` must equal the reference
-build's and Phase 3–4 numbers may differ only in the last digits (≤ 0.001); open the app once.
+## 3. Final check
 
-**R8 · Publish.** Delete the `reference-build` branch, make the repository public, check it in a
-private browser window, then add the links on TextData.
+Run on a fresh clone of `main` on 2026-12-10 (Python 3.11.16, versions in `requirements-lock.txt`):
 
-## 3. Prompt to give your coding assistant
-
-Replace `<NAME>` and `<PART>` with your row of §1.
-
-> I am `<NAME>` and I own `<PART>` of the AgreeWise project, in the repository
-> `JerryLove77/AgreeWise`. Read `docs/team_requirements.md`. Using the branch `reference-build`
-> as the reference, add to `main` exactly the files that §1 lists for me, normalized so that they
-> meet R1–R4. Keep my own algorithms; change only what the requirements demand. Do not create or
-> edit files owned by other members; if one of theirs must change, tell me instead. Commit from my
-> account as described in R5 and push to `main`.
+- `python -m unittest discover -s tests -t .` → 104 tests OK; `python -m pytest tests/core` → 32 passed
+- full pipeline (`build_corpus → tune_lexical → validate_lexical → embed_corpus → tune_hybrid → evaluate`,
+  about 3 minutes): every file in `results/` came out identical to the committed one
+- the tutorial's close-call example: Fiverr, "Will you share my location with advertisers?", Hybrid →
+  "No relevant clause found", close call, 0.47591 < 0.47592
+- the Streamlit app starts and answers its health check

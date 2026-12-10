@@ -1,3 +1,5 @@
+"""Check the core BM25 scorer against hand-computed scores, idf, length normalization and ties."""
+
 import math
 
 import pytest
