@@ -1,0 +1,800 @@
+{
+  "objective": "nDCG@10",
+  "tune_rule": "majority",
+  "rrf_k_grid": [
+    5,
+    10,
+    20,
+    40,
+    60,
+    100
+  ],
+  "granularities": {
+    "sentence": {
+      "dense_model": "all-MiniLM",
+      "dense_models_train": {
+        "multi-qa-MiniLM": {
+          "MRR": 0.361348820921824,
+          "nDCG@10": 0.25994983504970287,
+          "Recall@5": 0.19796601878225406,
+          "questions": 925
+        },
+        "all-MiniLM": {
+          "MRR": 0.3787376530753108,
+          "nDCG@10": 0.26823557987729835,
+          "Recall@5": 0.19836621691055029,
+          "questions": 925
+        }
+      },
+      "hybrid_grid": [
+        {
+          "lexical": "prf",
+          "k": 10,
+          "MRR": 0.38211158467859524,
+          "nDCG@10": 0.2764278635601257,
+          "Recall@5": 0.22015509036963216,
+          "questions": 925
+        },
+        {
+          "lexical": "prf",
+          "k": 20,
+          "MRR": 0.3810653536766591,
+          "nDCG@10": 0.2752675188099119,
+          "Recall@5": 0.2158052066300065,
+          "questions": 925
+        },
+        {
+          "lexical": "bm25",
+          "k": 10,
+          "MRR": 0.3848008103679512,
+          "nDCG@10": 0.27523428779786635,
+          "Recall@5": 0.21487181858211407,
+          "questions": 925
+        },
+        {
+          "lexical": "prf",
+          "k": 5,
+          "MRR": 0.38030966975082914,
+          "nDCG@10": 0.2744735348341094,
+          "Recall@5": 0.2199255491079135,
+          "questions": 925
+        },
+        {
+          "lexical": "prf",
+          "k": 60,
+          "MRR": 0.3817695173865128,
+          "nDCG@10": 0.27447153384997697,
+          "Recall@5": 0.21077516650298783,
+          "questions": 925
+        },
+        {
+          "lexical": "bm25",
+          "k": 5,
+          "MRR": 0.38462899053788846,
+          "nDCG@10": 0.27427124297825267,
+          "Recall@5": 0.21776203194843452,
+          "questions": 925
+        },
+        {
+          "lexical": "prf",
+          "k": 40,
+          "MRR": 0.3821828505233475,
+          "nDCG@10": 0.27403759163561814,
+          "Recall@5": 0.21068193178336284,
+          "questions": 925
+        },
+        {
+          "lexical": "bm25",
+          "k": 20,
+          "MRR": 0.38153484669900384,
+          "nDCG@10": 0.2734666616475829,
+          "Recall@5": 0.21273055691213424,
+          "questions": 925
+        },
+        {
+          "lexical": "bm25",
+          "k": 40,
+          "MRR": 0.38282061805272644,
+          "nDCG@10": 0.27308402188392605,
+          "Recall@5": 0.20936412600861276,
+          "questions": 925
+        },
+        {
+          "lexical": "prf",
+          "k": 100,
+          "MRR": 0.3798531671798396,
+          "nDCG@10": 0.27302177914512205,
+          "Recall@5": 0.20927396757702826,
+          "questions": 925
+        },
+        {
+          "lexical": "bm25",
+          "k": 60,
+          "MRR": 0.38200257949695793,
+          "nDCG@10": 0.2719296810244282,
+          "Recall@5": 0.20927405073055794,
+          "questions": 925
+        },
+        {
+          "lexical": "bm25",
+          "k": 100,
+          "MRR": 0.380771808717447,
+          "nDCG@10": 0.27134035990699384,
+          "Recall@5": 0.20753404740764256,
+          "questions": 925
+        }
+      ],
+      "ranking": {
+        "BM25 (tuned)": {
+          "train": {
+            "MRR": 0.32449774499151324,
+            "nDCG@10": 0.23325275373968707,
+            "Recall@5": 0.18132057688241093,
+            "questions": 925
+          },
+          "test": {
+            "any": {
+              "MRR": 0.501912564711377,
+              "nDCG@10": 0.322481035009612,
+              "Recall@5": 0.14390647224197725,
+              "questions": 366
+            },
+            "majority": {
+              "MRR": 0.30669839401123833,
+              "nDCG@10": 0.24831741955219488,
+              "Recall@5": 0.19926063536268715,
+              "questions": 272
+            }
+          }
+        },
+        "BM25+PRF (tuned)": {
+          "train": {
+            "MRR": 0.33040303460945286,
+            "nDCG@10": 0.23605437398174275,
+            "Recall@5": 0.18267552894349584,
+            "questions": 925
+          },
+          "test": {
+            "any": {
+              "MRR": 0.4913425446582392,
+              "nDCG@10": 0.3198148632768149,
+              "Recall@5": 0.14269620921156598,
+              "questions": 366
+            },
+            "majority": {
+              "MRR": 0.3105637212653803,
+              "nDCG@10": 0.2579003557423385,
+              "Recall@5": 0.21238171040560758,
+              "questions": 272
+            }
+          }
+        },
+        "Dense (multi-qa-MiniLM)": {
+          "train": {
+            "MRR": 0.361348820921824,
+            "nDCG@10": 0.25994983504970287,
+            "Recall@5": 0.19796601878225406,
+            "questions": 925
+          },
+          "test": {
+            "any": {
+              "MRR": 0.5528775760271237,
+              "nDCG@10": 0.34604825610258194,
+              "Recall@5": 0.1653225170158687,
+              "questions": 366
+            },
+            "majority": {
+              "MRR": 0.37450112250177203,
+              "nDCG@10": 0.29647420345999614,
+              "Recall@5": 0.2661681816167703,
+              "questions": 272
+            }
+          }
+        },
+        "Dense (all-MiniLM)": {
+          "train": {
+            "MRR": 0.3787376530753108,
+            "nDCG@10": 0.26823557987729835,
+            "Recall@5": 0.19836621691055029,
+            "questions": 925
+          },
+          "test": {
+            "any": {
+              "MRR": 0.5595445542733719,
+              "nDCG@10": 0.36339806862234,
+              "Recall@5": 0.1780710945432444,
+              "questions": 366
+            },
+            "majority": {
+              "MRR": 0.38159662024393587,
+              "nDCG@10": 0.3050895759391595,
+              "Recall@5": 0.25827726050853783,
+              "questions": 272
+            }
+          }
+        },
+        "Hybrid (prf+dense, k=10)": {
+          "train": {
+            "MRR": 0.38211158467859524,
+            "nDCG@10": 0.2764278635601257,
+            "Recall@5": 0.22015509036963216,
+            "questions": 925
+          },
+          "test": {
+            "any": {
+              "MRR": 0.5586553008847679,
+              "nDCG@10": 0.37323878431539537,
+              "Recall@5": 0.1763539407484008,
+              "questions": 366
+            },
+            "majority": {
+              "MRR": 0.3747644848996833,
+              "nDCG@10": 0.3104813740195378,
+              "Recall@5": 0.277259386430002,
+              "questions": 272
+            }
+          }
+        }
+      },
+      "not_found": {
+        "BM25 (tuned)": {
+          "threshold": 3.664509246741528,
+          "train": {
+            "precision": 0.38578680203045684,
+            "recall": 0.35764705882352943,
+            "F1": 0.3711843711843712,
+            "macro_F1": 0.5486969171179699,
+            "accuracy": 0.6185185185185185,
+            "predicted_not_found": 394,
+            "unanswerable": 425,
+            "questions": 1350
+          },
+          "test": {
+            "any": {
+              "precision": 0.10619469026548672,
+              "recall": 0.35294117647058826,
+              "F1": 0.16326530612244897,
+              "macro_F1": 0.4874519486201831,
+              "accuracy": 0.6925,
+              "predicted_not_found": 113,
+              "unanswerable": 34,
+              "questions": 400
+            },
+            "majority": {
+              "precision": 0.48672566371681414,
+              "recall": 0.4296875,
+              "F1": 0.45643153526970953,
+              "macro_F1": 0.6110422434845865,
+              "accuracy": 0.6725,
+              "predicted_not_found": 113,
+              "unanswerable": 128,
+              "questions": 400
+            }
+          }
+        },
+        "BM25+PRF (tuned)": {
+          "threshold": 3.7132137816040194,
+          "train": {
+            "precision": 0.419672131147541,
+            "recall": 0.30117647058823527,
+            "F1": 0.3506849315068493,
+            "macro_F1": 0.5550378972255059,
+            "accuracy": 0.6488888888888888,
+            "predicted_not_found": 305,
+            "unanswerable": 425,
+            "questions": 1350
+          },
+          "test": {
+            "any": {
+              "precision": 0.1320754716981132,
+              "recall": 0.4117647058823529,
+              "F1": 0.2,
+              "macro_F1": 0.5151515151515151,
+              "accuracy": 0.72,
+              "predicted_not_found": 106,
+              "unanswerable": 34,
+              "questions": 400
+            },
+            "majority": {
+              "precision": 0.5377358490566038,
+              "recall": 0.4453125,
+              "F1": 0.48717948717948717,
+              "macro_F1": 0.6375826764519344,
+              "accuracy": 0.7,
+              "predicted_not_found": 106,
+              "unanswerable": 128,
+              "questions": 400
+            }
+          }
+        },
+        "Dense (all-MiniLM)": {
+          "threshold": 0.4759194403886795,
+          "train": {
+            "precision": 0.4847972972972973,
+            "recall": 0.6752941176470588,
+            "F1": 0.5644051130776794,
+            "macro_F1": 0.6505923366933257,
+            "accuracy": 0.6718518518518518,
+            "predicted_not_found": 592,
+            "unanswerable": 425,
+            "questions": 1350
+          },
+          "test": {
+            "any": {
+              "precision": 0.16265060240963855,
+              "recall": 0.7941176470588235,
+              "F1": 0.26999999999999996,
+              "macro_F1": 0.5133333333333333,
+              "accuracy": 0.635,
+              "predicted_not_found": 166,
+              "unanswerable": 34,
+              "questions": 400
+            },
+            "majority": {
+              "precision": 0.5602409638554217,
+              "recall": 0.7265625,
+              "F1": 0.6326530612244898,
+              "macro_F1": 0.7096071630233121,
+              "accuracy": 0.73,
+              "predicted_not_found": 166,
+              "unanswerable": 128,
+              "questions": 400
+            }
+          }
+        },
+        "Hybrid (prf+dense, k=10)": {
+          "threshold": 0.4759194403886795,
+          "train": {
+            "precision": 0.4847972972972973,
+            "recall": 0.6752941176470588,
+            "F1": 0.5644051130776794,
+            "macro_F1": 0.6505923366933257,
+            "accuracy": 0.6718518518518518,
+            "predicted_not_found": 592,
+            "unanswerable": 425,
+            "questions": 1350
+          },
+          "test": {
+            "any": {
+              "precision": 0.16265060240963855,
+              "recall": 0.7941176470588235,
+              "F1": 0.26999999999999996,
+              "macro_F1": 0.5133333333333333,
+              "accuracy": 0.635,
+              "predicted_not_found": 166,
+              "unanswerable": 34,
+              "questions": 400
+            },
+            "majority": {
+              "precision": 0.5602409638554217,
+              "recall": 0.7265625,
+              "F1": 0.6326530612244898,
+              "macro_F1": 0.7096071630233121,
+              "accuracy": 0.73,
+              "predicted_not_found": 166,
+              "unanswerable": 128,
+              "questions": 400
+            }
+          }
+        },
+        "Always 'not found' (baseline)": {
+          "test": {
+            "any": {
+              "precision": 0.085,
+              "recall": 1.0,
+              "F1": 0.1566820276497696,
+              "macro_F1": 0.0783410138248848,
+              "accuracy": 0.085,
+              "predicted_not_found": 400,
+              "unanswerable": 34,
+              "questions": 400
+            },
+            "majority": {
+              "precision": 0.32,
+              "recall": 1.0,
+              "F1": 0.48484848484848486,
+              "macro_F1": 0.24242424242424243,
+              "accuracy": 0.32,
+              "predicted_not_found": 400,
+              "unanswerable": 128,
+              "questions": 400
+            }
+          }
+        }
+      }
+    },
+    "paragraph": {
+      "dense_model": "all-MiniLM",
+      "dense_models_train": {
+        "multi-qa-MiniLM": {
+          "MRR": 0.4449756310288115,
+          "nDCG@10": 0.39079208041068414,
+          "Recall@5": 0.346356743680273,
+          "questions": 925
+        },
+        "all-MiniLM": {
+          "MRR": 0.4602254757049303,
+          "nDCG@10": 0.3989628496613651,
+          "Recall@5": 0.3542129800767571,
+          "questions": 925
+        }
+      },
+      "hybrid_grid": [
+        {
+          "lexical": "bm25",
+          "k": 20,
+          "MRR": 0.4810201998519736,
+          "nDCG@10": 0.4149557174782697,
+          "Recall@5": 0.36455687812498944,
+          "questions": 925
+        },
+        {
+          "lexical": "prf",
+          "k": 20,
+          "MRR": 0.48001869156412624,
+          "nDCG@10": 0.41373268762187937,
+          "Recall@5": 0.3650020909649389,
+          "questions": 925
+        },
+        {
+          "lexical": "prf",
+          "k": 40,
+          "MRR": 0.4801774660319257,
+          "nDCG@10": 0.41348479699071977,
+          "Recall@5": 0.3627658337813133,
+          "questions": 925
+        },
+        {
+          "lexical": "bm25",
+          "k": 40,
+          "MRR": 0.47981290204605137,
+          "nDCG@10": 0.41346825343517146,
+          "Recall@5": 0.3643190808345605,
+          "questions": 925
+        },
+        {
+          "lexical": "bm25",
+          "k": 60,
+          "MRR": 0.480432500373734,
+          "nDCG@10": 0.41313434754256106,
+          "Recall@5": 0.36493469645017607,
+          "questions": 925
+        },
+        {
+          "lexical": "prf",
+          "k": 60,
+          "MRR": 0.48138628535680517,
+          "nDCG@10": 0.41313048402259184,
+          "Recall@5": 0.3646951051579531,
+          "questions": 925
+        },
+        {
+          "lexical": "bm25",
+          "k": 10,
+          "MRR": 0.4822071214193724,
+          "nDCG@10": 0.412782119837248,
+          "Recall@5": 0.3683489589232621,
+          "questions": 925
+        },
+        {
+          "lexical": "prf",
+          "k": 100,
+          "MRR": 0.4816857103261444,
+          "nDCG@10": 0.4123727334829795,
+          "Recall@5": 0.36395770986792625,
+          "questions": 925
+        },
+        {
+          "lexical": "bm25",
+          "k": 100,
+          "MRR": 0.4801054211327376,
+          "nDCG@10": 0.4121496440226692,
+          "Recall@5": 0.3640968216649329,
+          "questions": 925
+        },
+        {
+          "lexical": "prf",
+          "k": 10,
+          "MRR": 0.4783502006302377,
+          "nDCG@10": 0.41180737395541184,
+          "Recall@5": 0.37144306846473996,
+          "questions": 925
+        },
+        {
+          "lexical": "bm25",
+          "k": 5,
+          "MRR": 0.4820757771707803,
+          "nDCG@10": 0.41122447612986834,
+          "Recall@5": 0.372573408647712,
+          "questions": 925
+        },
+        {
+          "lexical": "prf",
+          "k": 5,
+          "MRR": 0.4761042463695196,
+          "nDCG@10": 0.4083999511956918,
+          "Recall@5": 0.37571553023720183,
+          "questions": 925
+        }
+      ],
+      "ranking": {
+        "BM25 (tuned)": {
+          "train": {
+            "MRR": 0.42223809631174314,
+            "nDCG@10": 0.36157116130899936,
+            "Recall@5": 0.32669692128360855,
+            "questions": 925
+          },
+          "test": {
+            "any": {
+              "MRR": 0.5959405621692834,
+              "nDCG@10": 0.4489019993858146,
+              "Recall@5": 0.30610435374886363,
+              "questions": 366
+            },
+            "majority": {
+              "MRR": 0.4218262487004494,
+              "nDCG@10": 0.3892448059150527,
+              "Recall@5": 0.36615034271284275,
+              "questions": 272
+            }
+          }
+        },
+        "BM25+PRF (tuned)": {
+          "train": {
+            "MRR": 0.41984179686374,
+            "nDCG@10": 0.36368647545433164,
+            "Recall@5": 0.32641659622000174,
+            "questions": 925
+          },
+          "test": {
+            "any": {
+              "MRR": 0.5860064719007964,
+              "nDCG@10": 0.45380782117637736,
+              "Recall@5": 0.3065916761147839,
+              "questions": 366
+            },
+            "majority": {
+              "MRR": 0.4206350377051908,
+              "nDCG@10": 0.39347744825397846,
+              "Recall@5": 0.3773496519820048,
+              "questions": 272
+            }
+          }
+        },
+        "Dense (multi-qa-MiniLM)": {
+          "train": {
+            "MRR": 0.4449756310288115,
+            "nDCG@10": 0.39079208041068414,
+            "Recall@5": 0.346356743680273,
+            "questions": 925
+          },
+          "test": {
+            "any": {
+              "MRR": 0.6335595731662451,
+              "nDCG@10": 0.4782946038712464,
+              "Recall@5": 0.3165340102894741,
+              "questions": 366
+            },
+            "majority": {
+              "MRR": 0.44755923679388065,
+              "nDCG@10": 0.4090205236471174,
+              "Recall@5": 0.4123585513750955,
+              "questions": 272
+            }
+          }
+        },
+        "Dense (all-MiniLM)": {
+          "train": {
+            "MRR": 0.4602254757049303,
+            "nDCG@10": 0.3989628496613651,
+            "Recall@5": 0.3542129800767571,
+            "questions": 925
+          },
+          "test": {
+            "any": {
+              "MRR": 0.6598892447132358,
+              "nDCG@10": 0.49440185407299353,
+              "Recall@5": 0.3343009380085875,
+              "questions": 366
+            },
+            "majority": {
+              "MRR": 0.46596018902914826,
+              "nDCG@10": 0.4219273135164241,
+              "Recall@5": 0.42892892952635603,
+              "questions": 272
+            }
+          }
+        },
+        "Hybrid (bm25+dense, k=20)": {
+          "train": {
+            "MRR": 0.4810201998519736,
+            "nDCG@10": 0.4149557174782697,
+            "Recall@5": 0.36455687812498944,
+            "questions": 925
+          },
+          "test": {
+            "any": {
+              "MRR": 0.6528464609342128,
+              "nDCG@10": 0.5035584421251331,
+              "Recall@5": 0.34482749015953534,
+              "questions": 366
+            },
+            "majority": {
+              "MRR": 0.47539945898843117,
+              "nDCG@10": 0.44154923162931053,
+              "Recall@5": 0.43063221500721505,
+              "questions": 272
+            }
+          }
+        }
+      },
+      "not_found": {
+        "BM25 (tuned)": {
+          "threshold": 3.145041149344116,
+          "train": {
+            "precision": 0.38004750593824227,
+            "recall": 0.3764705882352941,
+            "F1": 0.37825059101654845,
+            "macro_F1": 0.5472698478275838,
+            "accuracy": 0.6103703703703703,
+            "predicted_not_found": 421,
+            "unanswerable": 425,
+            "questions": 1350
+          },
+          "test": {
+            "any": {
+              "precision": 0.11940298507462686,
+              "recall": 0.47058823529411764,
+              "F1": 0.19047619047619047,
+              "macro_F1": 0.4876431585292344,
+              "accuracy": 0.66,
+              "predicted_not_found": 134,
+              "unanswerable": 34,
+              "questions": 400
+            },
+            "majority": {
+              "precision": 0.5149253731343284,
+              "recall": 0.5390625,
+              "F1": 0.5267175572519084,
+              "macro_F1": 0.6481171429382218,
+              "accuracy": 0.69,
+              "predicted_not_found": 134,
+              "unanswerable": 128,
+              "questions": 400
+            }
+          }
+        },
+        "BM25+PRF (tuned)": {
+          "threshold": 4.843012996913291,
+          "train": {
+            "precision": 0.38481675392670156,
+            "recall": 0.3458823529411765,
+            "F1": 0.3643122676579926,
+            "macro_F1": 0.5466569262220232,
+            "accuracy": 0.62,
+            "predicted_not_found": 382,
+            "unanswerable": 425,
+            "questions": 1350
+          },
+          "test": {
+            "any": {
+              "precision": 0.14035087719298245,
+              "recall": 0.47058823529411764,
+              "F1": 0.2162162162162162,
+              "macro_F1": 0.5191510528933843,
+              "accuracy": 0.71,
+              "predicted_not_found": 114,
+              "unanswerable": 34,
+              "questions": 400
+            },
+            "majority": {
+              "precision": 0.5175438596491229,
+              "recall": 0.4609375,
+              "F1": 0.487603305785124,
+              "macro_F1": 0.6326905417814509,
+              "accuracy": 0.69,
+              "predicted_not_found": 114,
+              "unanswerable": 128,
+              "questions": 400
+            }
+          }
+        },
+        "Dense (all-MiniLM)": {
+          "threshold": 0.41128139197826385,
+          "train": {
+            "precision": 0.509090909090909,
+            "recall": 0.5929411764705882,
+            "F1": 0.5478260869565216,
+            "macro_F1": 0.6570591108939912,
+            "accuracy": 0.6918518518518518,
+            "predicted_not_found": 495,
+            "unanswerable": 425,
+            "questions": 1350
+          },
+          "test": {
+            "any": {
+              "precision": 0.19117647058823528,
+              "recall": 0.7647058823529411,
+              "F1": 0.3058823529411765,
+              "macro_F1": 0.5592903828197946,
+              "accuracy": 0.705,
+              "predicted_not_found": 136,
+              "unanswerable": 34,
+              "questions": 400
+            },
+            "majority": {
+              "precision": 0.6102941176470589,
+              "recall": 0.6484375,
+              "F1": 0.6287878787878788,
+              "macro_F1": 0.7229760289461782,
+              "accuracy": 0.755,
+              "predicted_not_found": 136,
+              "unanswerable": 128,
+              "questions": 400
+            }
+          }
+        },
+        "Hybrid (bm25+dense, k=20)": {
+          "threshold": 0.41128139197826385,
+          "train": {
+            "precision": 0.509090909090909,
+            "recall": 0.5929411764705882,
+            "F1": 0.5478260869565216,
+            "macro_F1": 0.6570591108939912,
+            "accuracy": 0.6918518518518518,
+            "predicted_not_found": 495,
+            "unanswerable": 425,
+            "questions": 1350
+          },
+          "test": {
+            "any": {
+              "precision": 0.19117647058823528,
+              "recall": 0.7647058823529411,
+              "F1": 0.3058823529411765,
+              "macro_F1": 0.5592903828197946,
+              "accuracy": 0.705,
+              "predicted_not_found": 136,
+              "unanswerable": 34,
+              "questions": 400
+            },
+            "majority": {
+              "precision": 0.6102941176470589,
+              "recall": 0.6484375,
+              "F1": 0.6287878787878788,
+              "macro_F1": 0.7229760289461782,
+              "accuracy": 0.755,
+              "predicted_not_found": 136,
+              "unanswerable": 128,
+              "questions": 400
+            }
+          }
+        },
+        "Always 'not found' (baseline)": {
+          "test": {
+            "any": {
+              "precision": 0.085,
+              "recall": 1.0,
+              "F1": 0.1566820276497696,
+              "macro_F1": 0.0783410138248848,
+              "accuracy": 0.085,
+              "predicted_not_found": 400,
+              "unanswerable": 34,
+              "questions": 400
+            },
+            "majority": {
+              "precision": 0.32,
+              "recall": 1.0,
+              "F1": 0.48484848484848486,
+              "macro_F1": 0.24242424242424243,
+              "accuracy": 0.32,
+              "predicted_not_found": 400,
+              "unanswerable": 128,
+              "questions": 400
+            }
+          }
+        }
+      }
+    }
+  }
+}

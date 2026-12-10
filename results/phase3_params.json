@@ -1,0 +1,30 @@
+{
+  "sentence": {
+    "dense_model": "all-MiniLM",
+    "hybrid": {
+      "lexical": "prf",
+      "k": 10
+    },
+    "threshold_objective": "macro_f1",
+    "thresholds": {
+      "bm25": 3.664509246741528,
+      "prf": 3.7132137816040194,
+      "dense": 0.4759194403886795,
+      "hybrid": 0.4759194403886795
+    }
+  },
+  "paragraph": {
+    "dense_model": "all-MiniLM",
+    "hybrid": {
+      "lexical": "bm25",
+      "k": 20
+    },
+    "threshold_objective": "macro_f1",
+    "thresholds": {
+      "bm25": 3.145041149344116,
+      "prf": 4.843012996913291,
+      "dense": 0.41128139197826385,
+      "hybrid": 0.41128139197826385
+    }
+  }
+}
