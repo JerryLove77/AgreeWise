@@ -1,0 +1,17 @@
+# Data is downloaded and rebuilt by scripts/, never committed
+data/raw/
+data/processed/
+data/embeddings/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
