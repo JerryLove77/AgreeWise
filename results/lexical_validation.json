@@ -1,0 +1,1126 @@
+{
+  "objective": "nDCG@10",
+  "validation_policies": 5,
+  "seeds": [
+    410,
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419
+  ],
+  "granularities": {
+    "sentence": {
+      "held_out_validation": {
+        "splits": [
+          {
+            "seed": 410,
+            "validation_policies": [
+              "Brilliant _26",
+              "Evernote _4",
+              "IMDb Movies & TV _8",
+              "Khan Academy _27",
+              "TouchNote: Cards & Gifts _17"
+            ],
+            "tuning_questions": 733,
+            "validation_questions": 192,
+            "bm25": {
+              "k1": 0.2,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 2,
+              "fb_terms": 5,
+              "weight": 0.05
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.3594938011996815,
+                "nDCG@10": 0.21134273033513737,
+                "Recall@5": 0.14653938230376776
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.3343141773397651,
+                "nDCG@10": 0.21801138071265905,
+                "Recall@5": 0.14240066580941266
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.3349319402542597,
+                "nDCG@10": 0.2162086624268511,
+                "Recall@5": 0.14783179889566347
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.3343141773397651,
+                "nDCG@10": 0.21801138071265905,
+                "Recall@5": 0.14240066580941266
+              }
+            }
+          },
+          {
+            "seed": 411,
+            "validation_policies": [
+              "Brilliant _26",
+              "Farm Frenzy Free: Time management game _7",
+              "Goodreads _6",
+              "Khan Academy _27",
+              "Tastemade _16"
+            ],
+            "tuning_questions": 743,
+            "validation_questions": 182,
+            "bm25": {
+              "k1": 0.2,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 10,
+              "fb_terms": 20,
+              "weight": 0.2
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.41160041979532697,
+                "nDCG@10": 0.30144174921194805,
+                "Recall@5": 0.2360067178506094
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.4530778167646916,
+                "nDCG@10": 0.31901931626675845,
+                "Recall@5": 0.2530338146853986
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.3909584841516191,
+                "nDCG@10": 0.28870297347864704,
+                "Recall@5": 0.22817078597621587
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.4530778167646916,
+                "nDCG@10": 0.31901931626675845,
+                "Recall@5": 0.2530338146853986
+              }
+            }
+          },
+          {
+            "seed": 412,
+            "validation_policies": [
+              "Cake Web Browser _1",
+              "Dictionary _22",
+              "IMDb Movies & TV _8",
+              "TouchPal Keyboard _3",
+              "White Noise Generator _25"
+            ],
+            "tuning_questions": 755,
+            "validation_questions": 170,
+            "bm25": {
+              "k1": 0.2,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 1,
+              "fb_terms": 10,
+              "weight": 0.1
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.43570587521419557,
+                "nDCG@10": 0.34047212762066054,
+                "Recall@5": 0.2898368511284112
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.4149008795562589,
+                "nDCG@10": 0.3387807496302752,
+                "Recall@5": 0.29785510454308406
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.39976353983952073,
+                "nDCG@10": 0.3251247681322622,
+                "Recall@5": 0.29274933364447425
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.4149008795562589,
+                "nDCG@10": 0.3387807496302752,
+                "Recall@5": 0.29785510454308406
+              }
+            }
+          },
+          {
+            "seed": 413,
+            "validation_policies": [
+              "Evie Launcher _24",
+              "Recipe, Menu & Cooking Planner _12",
+              "The Washington Post Classic _21",
+              "USPS MOBILE _20",
+              "World Travel Guide by Triposo _19"
+            ],
+            "tuning_questions": 796,
+            "validation_questions": 129,
+            "bm25": {
+              "k1": 0.6,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 2,
+              "fb_terms": 5,
+              "weight": 0.1
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.1676504740417368,
+                "nDCG@10": 0.1282433538375037,
+                "Recall@5": 0.1166297526762643
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.18374723798105222,
+                "nDCG@10": 0.13737190104524363,
+                "Recall@5": 0.1424572412944506
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.18082436326473456,
+                "nDCG@10": 0.1424573283620434,
+                "Recall@5": 0.1275993601574997
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.19147015300932616,
+                "nDCG@10": 0.1423789201866574,
+                "Recall@5": 0.14331856773717236
+              }
+            }
+          },
+          {
+            "seed": 414,
+            "validation_policies": [
+              "MyChart _23",
+              "QuickBooks Accounting: Invoicing & Expenses _9",
+              "Tastemade _16",
+              "TripAdvisor Hotels Flights Restaurants Attractions _18",
+              "World Travel Guide by Triposo _19"
+            ],
+            "tuning_questions": 722,
+            "validation_questions": 203,
+            "bm25": {
+              "k1": 0.2,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 2,
+              "fb_terms": 5,
+              "weight": 0.3
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.21996516022066973,
+                "nDCG@10": 0.13815184474579095,
+                "Recall@5": 0.0790101457003115
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.26292915170340747,
+                "nDCG@10": 0.16902402310234377,
+                "Recall@5": 0.10032527836862878
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.23958054871855733,
+                "nDCG@10": 0.164285912216108,
+                "Recall@5": 0.09825343864449439
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.26292915170340747,
+                "nDCG@10": 0.16902402310234377,
+                "Recall@5": 0.10032527836862878
+              }
+            }
+          },
+          {
+            "seed": 415,
+            "validation_policies": [
+              "Goodreads _6",
+              "Habit Tracker _11",
+              "Khan Academy _27",
+              "USPS MOBILE _20",
+              "White Noise Generator _25"
+            ],
+            "tuning_questions": 793,
+            "validation_questions": 132,
+            "bm25": {
+              "k1": 0.2,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 2,
+              "fb_terms": 5,
+              "weight": 0.05
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.3468212422053133,
+                "nDCG@10": 0.2655910827088948,
+                "Recall@5": 0.24046587490214938
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.4082314070674507,
+                "nDCG@10": 0.2902605483506638,
+                "Recall@5": 0.2580554612417358
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.39921174447338365,
+                "nDCG@10": 0.29222718664772485,
+                "Recall@5": 0.25012437634986645
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.4082314070674507,
+                "nDCG@10": 0.2902605483506638,
+                "Recall@5": 0.2580554612417358
+              }
+            }
+          },
+          {
+            "seed": 416,
+            "validation_policies": [
+              "Brilliant _26",
+              "Habit Tracker _11",
+              "Runkeeper _5",
+              "Starbucks _15",
+              "World Travel Guide by Triposo _19"
+            ],
+            "tuning_questions": 747,
+            "validation_questions": 178,
+            "bm25": {
+              "k1": 0.9,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 2,
+              "fb_terms": 5,
+              "weight": 0.1
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.21927766001796145,
+                "nDCG@10": 0.16582748907305944,
+                "Recall@5": 0.15816002267217846
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.20844622906788884,
+                "nDCG@10": 0.16621882687502762,
+                "Recall@5": 0.14964542188528507
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.20334947265035688,
+                "nDCG@10": 0.17129383334512363,
+                "Recall@5": 0.1485928838029473
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.22162465534630435,
+                "nDCG@10": 0.1734159965109051,
+                "Recall@5": 0.15007757400283045
+              }
+            }
+          },
+          {
+            "seed": 417,
+            "validation_policies": [
+              "Cake Web Browser _1",
+              "Clean Master_2",
+              "Tastemade _16",
+              "TripAdvisor Hotels Flights Restaurants Attractions _18",
+              "White Noise Generator _25"
+            ],
+            "tuning_questions": 755,
+            "validation_questions": 170,
+            "bm25": {
+              "k1": 0.2,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 1,
+              "fb_terms": 5,
+              "weight": 0.05
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.3425297014166744,
+                "nDCG@10": 0.2630536564477328,
+                "Recall@5": 0.20697627782177205
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.38038310909813616,
+                "nDCG@10": 0.283210088319057,
+                "Recall@5": 0.23088532140510482
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.37587848124290707,
+                "nDCG@10": 0.2832524461065368,
+                "Recall@5": 0.2333469582337493
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.38038310909813616,
+                "nDCG@10": 0.283210088319057,
+                "Recall@5": 0.23088532140510482
+              }
+            }
+          },
+          {
+            "seed": 418,
+            "validation_policies": [
+              "Dictionary _22",
+              "Evernote _4",
+              "IMDb Movies & TV _8",
+              "Khan Academy _27",
+              "MyChart _23"
+            ],
+            "tuning_questions": 722,
+            "validation_questions": 203,
+            "bm25": {
+              "k1": 0.2,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 2,
+              "fb_terms": 5,
+              "weight": 0.05
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.3618061744520416,
+                "nDCG@10": 0.22763768966075634,
+                "Recall@5": 0.13994664209364185
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.38184211374099414,
+                "nDCG@10": 0.24994058700952498,
+                "Recall@5": 0.14924961234142164
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.3912753534878321,
+                "nDCG@10": 0.25071108301658285,
+                "Recall@5": 0.15730436680259194
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.38184211374099414,
+                "nDCG@10": 0.24994058700952498,
+                "Recall@5": 0.14924961234142164
+              }
+            }
+          },
+          {
+            "seed": 419,
+            "validation_policies": [
+              "Evernote _4",
+              "IMDb Movies & TV _8",
+              "Tastemade _16",
+              "TouchNote: Cards & Gifts _17",
+              "TripAdvisor Hotels Flights Restaurants Attractions _18"
+            ],
+            "tuning_questions": 729,
+            "validation_questions": 196,
+            "bm25": {
+              "k1": 0.2,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 2,
+              "fb_terms": 10,
+              "weight": 0.1
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.28755965876400075,
+                "nDCG@10": 0.1711425248696292,
+                "Recall@5": 0.10144276629223584
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.2641119328134538,
+                "nDCG@10": 0.1765368875804625,
+                "Recall@5": 0.10638518142519456
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.2605491494248576,
+                "nDCG@10": 0.17535768177014038,
+                "Recall@5": 0.10456204412446805
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.2641119328134538,
+                "nDCG@10": 0.1765368875804625,
+                "Recall@5": 0.10638518142519456
+              }
+            }
+          }
+        ],
+        "mean_validation": {
+          "BM25 (default)": {
+            "MRR": 0.3152410167327602,
+            "nDCG@10": 0.2212904248511113,
+            "Recall@5": 0.1715014433441342
+          },
+          "BM25 (tuned)": {
+            "MRR": 0.3291984055133099,
+            "nDCG@10": 0.23483743088920156,
+            "Recall@5": 0.18302931029997163
+          },
+          "BM25+PRF (tuned)": {
+            "MRR": 0.31763230775080287,
+            "nDCG@10": 0.23096218755020206,
+            "Recall@5": 0.1788535346631971
+          },
+          "BM25 (results/lexical_params.json)": {
+            "MRR": 0.3312885396439788,
+            "nDCG@10": 0.2360578497669307,
+            "Recall@5": 0.18315865815599836
+          }
+        },
+        "splits_where_tuned_bm25_beats_default": 9,
+        "splits_where_prf_beats_tuned_bm25": 5,
+        "splits_choosing_b_0": 10,
+        "splits_choosing_the_committed_bm25": 8
+      },
+      "ranking_convention": {
+        "BM25 (default)": {
+          "any": {
+            "all_passages": {
+              "MRR": 0.475562895740798,
+              "nDCG@10": 0.3086573726381924,
+              "Recall@5": 0.13102768128182737,
+              "questions": 366
+            },
+            "matched_only": {
+              "MRR": 0.46376409119143375,
+              "nDCG@10": 0.2840200032605665,
+              "Recall@5": 0.1237982531507599,
+              "questions": 366
+            }
+          },
+          "majority": {
+            "all_passages": {
+              "MRR": 0.2922652667584748,
+              "nDCG@10": 0.24112048123957427,
+              "Recall@5": 0.20536538114663117,
+              "questions": 272
+            },
+            "matched_only": {
+              "MRR": 0.2844934180009102,
+              "nDCG@10": 0.23772177625012467,
+              "Recall@5": 0.20536538114663117,
+              "questions": 272
+            }
+          }
+        },
+        "BM25 (tuned)": {
+          "any": {
+            "all_passages": {
+              "MRR": 0.501912564711377,
+              "nDCG@10": 0.322481035009612,
+              "Recall@5": 0.14390647224197725,
+              "questions": 366
+            },
+            "matched_only": {
+              "MRR": 0.4901137601620129,
+              "nDCG@10": 0.29784366563198605,
+              "Recall@5": 0.13667704411090975,
+              "questions": 366
+            }
+          },
+          "majority": {
+            "all_passages": {
+              "MRR": 0.30669839401123833,
+              "nDCG@10": 0.24831741955219488,
+              "Recall@5": 0.19926063536268715,
+              "questions": 272
+            },
+            "matched_only": {
+              "MRR": 0.2989265452536738,
+              "nDCG@10": 0.24491871456274528,
+              "Recall@5": 0.19926063536268715,
+              "questions": 272
+            }
+          }
+        },
+        "BM25+PRF (tuned)": {
+          "any": {
+            "all_passages": {
+              "MRR": 0.4913425446582392,
+              "nDCG@10": 0.3198148632768149,
+              "Recall@5": 0.14269620921156598,
+              "questions": 366
+            },
+            "matched_only": {
+              "MRR": 0.48341477043035835,
+              "nDCG@10": 0.3066496959040343,
+              "Recall@5": 0.1392321186573115,
+              "questions": 366
+            }
+          },
+          "majority": {
+            "all_passages": {
+              "MRR": 0.3105637212653803,
+              "nDCG@10": 0.2579003557423385,
+              "Recall@5": 0.21238171040560758,
+              "questions": 272
+            },
+            "matched_only": {
+              "MRR": 0.3052457564863642,
+              "nDCG@10": 0.25573088948505224,
+              "Recall@5": 0.21238171040560758,
+              "questions": 272
+            }
+          }
+        }
+      }
+    },
+    "paragraph": {
+      "held_out_validation": {
+        "splits": [
+          {
+            "seed": 410,
+            "validation_policies": [
+              "Brilliant _26",
+              "Evernote _4",
+              "IMDb Movies & TV _8",
+              "Khan Academy _27",
+              "TouchNote: Cards & Gifts _17"
+            ],
+            "tuning_questions": 733,
+            "validation_questions": 192,
+            "bm25": {
+              "k1": 3.0,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 1,
+              "fb_terms": 5,
+              "weight": 0.05
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.46758053486884926,
+                "nDCG@10": 0.3623915679704308,
+                "Recall@5": 0.29682990620490635
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.4901469811653811,
+                "nDCG@10": 0.37509539264150776,
+                "Recall@5": 0.3029158775252526
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.48669436390561166,
+                "nDCG@10": 0.3784007129858919,
+                "Recall@5": 0.30827809343434354
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.4932231765267327,
+                "nDCG@10": 0.37565281440795895,
+                "Recall@5": 0.3048255997474748
+              }
+            }
+          },
+          {
+            "seed": 411,
+            "validation_policies": [
+              "Brilliant _26",
+              "Farm Frenzy Free: Time management game _7",
+              "Goodreads _6",
+              "Khan Academy _27",
+              "Tastemade _16"
+            ],
+            "tuning_questions": 743,
+            "validation_questions": 182,
+            "bm25": {
+              "k1": 2.0,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 1,
+              "fb_terms": 5,
+              "weight": 0.2
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.4794937824598478,
+                "nDCG@10": 0.45561712508510926,
+                "Recall@5": 0.41972789115646275
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.49962249633856143,
+                "nDCG@10": 0.45950829290535633,
+                "Recall@5": 0.43214939822082704
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.49141675179778976,
+                "nDCG@10": 0.4610361067115081,
+                "Recall@5": 0.45851648351648383
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.49962249633856143,
+                "nDCG@10": 0.45950829290535633,
+                "Recall@5": 0.43214939822082704
+              }
+            }
+          },
+          {
+            "seed": 412,
+            "validation_policies": [
+              "Cake Web Browser _1",
+              "Dictionary _22",
+              "IMDb Movies & TV _8",
+              "TouchPal Keyboard _3",
+              "White Noise Generator _25"
+            ],
+            "tuning_questions": 755,
+            "validation_questions": 170,
+            "bm25": {
+              "k1": 2.0,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 1,
+              "fb_terms": 5,
+              "weight": 0.2
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.5370568206303503,
+                "nDCG@10": 0.5114043138006235,
+                "Recall@5": 0.5022370766488414
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.5425773934527808,
+                "nDCG@10": 0.5097254787793477,
+                "Recall@5": 0.512878787878788
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.5458854357073546,
+                "nDCG@10": 0.5266233754203818,
+                "Recall@5": 0.5132174688057043
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.5425773934527808,
+                "nDCG@10": 0.5097254787793477,
+                "Recall@5": 0.512878787878788
+              }
+            }
+          },
+          {
+            "seed": 413,
+            "validation_policies": [
+              "Evie Launcher _24",
+              "Recipe, Menu & Cooking Planner _12",
+              "The Washington Post Classic _21",
+              "USPS MOBILE _20",
+              "World Travel Guide by Triposo _19"
+            ],
+            "tuning_questions": 796,
+            "validation_questions": 129,
+            "bm25": {
+              "k1": 3.0,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 1,
+              "fb_terms": 5,
+              "weight": 0.2
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.22922111357591635,
+                "nDCG@10": 0.23635019277190228,
+                "Recall@5": 0.20758582502768552
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.23949062378274413,
+                "nDCG@10": 0.23657772335724084,
+                "Recall@5": 0.219859726836471
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.23202742960141348,
+                "nDCG@10": 0.2184210514884546,
+                "Recall@5": 0.22308970099667774
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.2487757455061491,
+                "nDCG@10": 0.24322712810478606,
+                "Recall@5": 0.2224437061646364
+              }
+            }
+          },
+          {
+            "seed": 414,
+            "validation_policies": [
+              "MyChart _23",
+              "QuickBooks Accounting: Invoicing & Expenses _9",
+              "Tastemade _16",
+              "TripAdvisor Hotels Flights Restaurants Attractions _18",
+              "World Travel Guide by Triposo _19"
+            ],
+            "tuning_questions": 722,
+            "validation_questions": 203,
+            "bm25": {
+              "k1": 2.0,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 1,
+              "fb_terms": 5,
+              "weight": 0.2
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.2989643660952124,
+                "nDCG@10": 0.23239842223215523,
+                "Recall@5": 0.16804981660401141
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.32477858664638143,
+                "nDCG@10": 0.2514437580176247,
+                "Recall@5": 0.19130294120533417
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.330342479056933,
+                "nDCG@10": 0.25041193634685477,
+                "Recall@5": 0.19830224192613435
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.32477858664638143,
+                "nDCG@10": 0.2514437580176247,
+                "Recall@5": 0.19130294120533417
+              }
+            }
+          },
+          {
+            "seed": 415,
+            "validation_policies": [
+              "Goodreads _6",
+              "Habit Tracker _11",
+              "Khan Academy _27",
+              "USPS MOBILE _20",
+              "White Noise Generator _25"
+            ],
+            "tuning_questions": 793,
+            "validation_questions": 132,
+            "bm25": {
+              "k1": 3.0,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 1,
+              "fb_terms": 5,
+              "weight": 0.2
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.4606257237721913,
+                "nDCG@10": 0.4351478359225791,
+                "Recall@5": 0.41774891774891787
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.47095064345539983,
+                "nDCG@10": 0.43711403189768017,
+                "Recall@5": 0.4285443722943724
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.458945512995628,
+                "nDCG@10": 0.4267725849799033,
+                "Recall@5": 0.4308261183261184
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.48068789694265324,
+                "nDCG@10": 0.4410933353278982,
+                "Recall@5": 0.42475649350649364
+              }
+            }
+          },
+          {
+            "seed": 416,
+            "validation_policies": [
+              "Brilliant _26",
+              "Habit Tracker _11",
+              "Runkeeper _5",
+              "Starbucks _15",
+              "World Travel Guide by Triposo _19"
+            ],
+            "tuning_questions": 747,
+            "validation_questions": 178,
+            "bm25": {
+              "k1": 3.0,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 1,
+              "fb_terms": 5,
+              "weight": 0.05
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.2697994376258837,
+                "nDCG@10": 0.2627364959539994,
+                "Recall@5": 0.2605571161048689
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.2721895990608874,
+                "nDCG@10": 0.2578927415982761,
+                "Recall@5": 0.24454588014981274
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.26807607495288005,
+                "nDCG@10": 0.24684481943437103,
+                "Recall@5": 0.23986423220973788
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.2708841045224633,
+                "nDCG@10": 0.25937603211368815,
+                "Recall@5": 0.2512874531835206
+              }
+            }
+          },
+          {
+            "seed": 417,
+            "validation_policies": [
+              "Cake Web Browser _1",
+              "Clean Master_2",
+              "Tastemade _16",
+              "TripAdvisor Hotels Flights Restaurants Attractions _18",
+              "White Noise Generator _25"
+            ],
+            "tuning_questions": 755,
+            "validation_questions": 170,
+            "bm25": {
+              "k1": 2.0,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 1,
+              "fb_terms": 5,
+              "weight": 0.2
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.40938495368405087,
+                "nDCG@10": 0.3776623846276036,
+                "Recall@5": 0.3652785243652117
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.4514916162031176,
+                "nDCG@10": 0.4001594409760001,
+                "Recall@5": 0.39848971977454956
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.45442660069080654,
+                "nDCG@10": 0.4002370966960203,
+                "Recall@5": 0.40080484015468537
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.4514916162031176,
+                "nDCG@10": 0.4001594409760001,
+                "Recall@5": 0.39848971977454956
+              }
+            }
+          },
+          {
+            "seed": 418,
+            "validation_policies": [
+              "Dictionary _22",
+              "Evernote _4",
+              "IMDb Movies & TV _8",
+              "Khan Academy _27",
+              "MyChart _23"
+            ],
+            "tuning_questions": 722,
+            "validation_questions": 203,
+            "bm25": {
+              "k1": 2.0,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 1,
+              "fb_terms": 1,
+              "weight": 0.05
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.47698929285345204,
+                "nDCG@10": 0.3609532029773223,
+                "Recall@5": 0.2868567248457138
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.4985993623695633,
+                "nDCG@10": 0.3677326065107567,
+                "Recall@5": 0.2962638885632223
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.5069553373117848,
+                "nDCG@10": 0.37759958999065973,
+                "Recall@5": 0.30219476666158807
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.4985993623695633,
+                "nDCG@10": 0.3677326065107567,
+                "Recall@5": 0.2962638885632223
+              }
+            }
+          },
+          {
+            "seed": 419,
+            "validation_policies": [
+              "Evernote _4",
+              "IMDb Movies & TV _8",
+              "Tastemade _16",
+              "TouchNote: Cards & Gifts _17",
+              "TripAdvisor Hotels Flights Restaurants Attractions _18"
+            ],
+            "tuning_questions": 729,
+            "validation_questions": 196,
+            "bm25": {
+              "k1": 1.5,
+              "b": 0.0
+            },
+            "prf": {
+              "fb_docs": 1,
+              "fb_terms": 5,
+              "weight": 0.2
+            },
+            "validation": {
+              "BM25 (default)": {
+                "MRR": 0.4013170807807887,
+                "nDCG@10": 0.30900486939156324,
+                "Recall@5": 0.24645590714334006
+              },
+              "BM25 (tuned)": {
+                "MRR": 0.43047851011335686,
+                "nDCG@10": 0.3346641480736401,
+                "Recall@5": 0.27868130198957275
+              },
+              "BM25+PRF (tuned)": {
+                "MRR": 0.4239465114367218,
+                "nDCG@10": 0.33080550920484714,
+                "Recall@5": 0.27677401217949027
+              },
+              "BM25 (results/lexical_params.json)": {
+                "MRR": 0.43897676828759424,
+                "nDCG@10": 0.33827406721618425,
+                "Recall@5": 0.2794801063598057
+              }
+            }
+          }
+        ],
+        "mean_validation": {
+          "BM25 (default)": {
+            "MRR": 0.4030433106346544,
+            "nDCG@10": 0.35436664107332894,
+            "Recall@5": 0.31713277058499595
+          },
+          "BM25 (tuned)": {
+            "MRR": 0.42203258125881743,
+            "nDCG@10": 0.36299136147574307,
+            "Recall@5": 0.33056318944382024
+          },
+          "BM25+PRF (tuned)": {
+            "MRR": 0.41987164974569247,
+            "nDCG@10": 0.3617152783258893,
+            "Recall@5": 0.3351867958210964
+          },
+          "BM25 (results/lexical_params.json)": {
+            "MRR": 0.42496171467959964,
+            "nDCG@10": 0.36461929543596017,
+            "Recall@5": 0.33138780946046525
+          }
+        },
+        "splits_where_tuned_bm25_beats_default": 8,
+        "splits_where_prf_beats_tuned_bm25": 5,
+        "splits_choosing_b_0": 10,
+        "splits_choosing_the_committed_bm25": 5
+      },
+      "ranking_convention": {
+        "BM25 (default)": {
+          "any": {
+            "all_passages": {
+              "MRR": 0.5727123394121623,
+              "nDCG@10": 0.43809375550708857,
+              "Recall@5": 0.29430436149861205,
+              "questions": 366
+            },
+            "matched_only": {
+              "MRR": 0.5523721060294474,
+              "nDCG@10": 0.38420088917558753,
+              "Recall@5": 0.2518503522413241,
+              "questions": 366
+            }
+          },
+          "majority": {
+            "all_passages": {
+              "MRR": 0.4086268410428827,
+              "nDCG@10": 0.37663142799394544,
+              "Recall@5": 0.35864341948900763,
+              "questions": 272
+            },
+            "matched_only": {
+              "MRR": 0.3972504122471352,
+              "nDCG@10": 0.3638342427223802,
+              "Recall@5": 0.34945224301841943,
+              "questions": 272
+            }
+          }
+        },
+        "BM25 (tuned)": {
+          "any": {
+            "all_passages": {
+              "MRR": 0.5959405621692834,
+              "nDCG@10": 0.4489019993858146,
+              "Recall@5": 0.30610435374886363,
+              "questions": 366
+            },
+            "matched_only": {
+              "MRR": 0.5756003287865686,
+              "nDCG@10": 0.395009133054314,
+              "Recall@5": 0.2636503444915757,
+              "questions": 366
+            }
+          },
+          "majority": {
+            "all_passages": {
+              "MRR": 0.4218262487004494,
+              "nDCG@10": 0.3892448059150527,
+              "Recall@5": 0.36615034271284275,
+              "questions": 272
+            },
+            "matched_only": {
+              "MRR": 0.41044981990470186,
+              "nDCG@10": 0.3764476206434875,
+              "Recall@5": 0.3569591662422545,
+              "questions": 272
+            }
+          }
+        },
+        "BM25+PRF (tuned)": {
+          "any": {
+            "all_passages": {
+              "MRR": 0.5860064719007964,
+              "nDCG@10": 0.45380782117637736,
+              "Recall@5": 0.3065916761147839,
+              "questions": 366
+            },
+            "matched_only": {
+              "MRR": 0.5744862064343099,
+              "nDCG@10": 0.422449069260468,
+              "Recall@5": 0.281559149442913,
+              "questions": 366
+            }
+          },
+          "majority": {
+            "all_passages": {
+              "MRR": 0.4206350377051908,
+              "nDCG@10": 0.39347744825397846,
+              "Recall@5": 0.3773496519820048,
+              "questions": 272
+            },
+            "matched_only": {
+              "MRR": 0.4132580165408054,
+              "nDCG@10": 0.3866181391707257,
+              "Recall@5": 0.3718349460996519,
+              "questions": 272
+            }
+          }
+        }
+      }
+    }
+  }
+}
