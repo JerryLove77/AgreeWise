@@ -631,7 +631,14 @@ The team documents responsibility for individual files in [the file ownership ta
 Bochun used Claude Code to help write the earlier end-to-end implementation, tests and
 documentation, including the evaluation and app used here. He used OpenAI Codex to assemble
 his Phase 4–5 files for this repository, update the documentation and check the integrated
-submission. The team reviewed the combined implementation and ran both test suites and the
+submission.
+
+Jianrui used Claude Code to integrate the three parts: it wrote the facade code that connects
+`src/agreewise/` to the core modules, extended the loader's input checks, ported the team's earlier
+tests to `tests/core/`, wrote `docs/team_requirements.md` and test docstrings, and ran the test
+suites and the full pipeline to check the results. Jianrui reviewed these changes and the results.
+
+The team reviewed the combined implementation and ran both test suites and the
 full pipeline on PrivacyQA. The result tables come from those scripts. The team's
 [verification record](docs/team_requirements.md) includes the test counts, numerical checks
 and a search example.
