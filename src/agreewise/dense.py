@@ -13,9 +13,6 @@ Encoding all passages takes a few seconds on a laptop CPU, but evaluation and th
 repeat it, so scripts/embed_corpus.py stores the vectors in data/embeddings/<model>/ and
 DenseRetriever loads them. Questions that are not in the store (for example, typed into the
 app) are encoded on the fly.
-
-This module needs numpy and sentence-transformers (see requirements.txt). The rest of the
-package does not, so Phases 1-2 still run on a plain Python installation.
 """
 
 from __future__ import annotations

@@ -1,3 +1,5 @@
+"""End-to-end tests for hybrid retrieval and not-found answerability."""
+
 import math
 import tempfile
 import unittest

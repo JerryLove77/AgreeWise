@@ -1,3 +1,5 @@
+"""Tests for dense retrieval, RRF fusion and the hybrid retriever."""
+
 import numpy as np
 import pytest
 
